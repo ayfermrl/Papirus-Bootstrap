@@ -1,0 +1,51 @@
+.navbar {
+  background-color: #f3f2ec;
+}
+.navbar-brand {
+  color: rgb(0, 0, 0);
+}
+.carousel {
+  background-color: #f3f2ec;
+}
+hr {
+  color: grey;
+}
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+  background-color: rgba(0, 0, 0, 0.462);
+}
+.clients {
+  background-color: #edebe4;
+}
+.clients h2 {
+  color: gray;
+}
+
+.product-entry h2,
+h3 {
+  color: rgba(0, 0, 0, 0.831);
+}
+.quote {
+  background-color: #edebe4;
+  height: 600px;
+  color: rgba(2, 25, 25, 0.619);
+}
+.quote h3 {
+  color: rgba(2, 25, 25, 0.619);
+}
+.ft {
+  background-color: rgb(113, 112, 110);
+}
+.slideimg {
+  height: 400px;
+}
+.slideimg1 {
+  height: 400px;
+}
+.kart a {
+  background-color: rgb(246, 41, 41);
+  color: rgb(255, 255, 255);
+}
+.kart a:hover {
+  background-color: rgb(246, 41, 41);
+}
